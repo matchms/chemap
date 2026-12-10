@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+title: chemap
+message: >-
+  If you use this software in your research, please cite the
+  preferred publication below. To cite the software itself,
+  use the project-level software authors listed here.
+type: software
+# Project-level software authors, alphabetically by full family name.
+authors:
+  - family-names: Huber
+    given-names: Florian
+    orcid: 'https://orcid.org/0000-0002-3535-9406'
+    affiliation: Centre for Digitalisation and Digitality, Düsseldorf University of Applied Sciences
+  - family-names: Pollmann
+    given-names: Julian
+    orcid: 'https://orcid.org/0009-0004-3784-0019'
+    affiliation: Centre for Digitalisation and Digitality, Düsseldorf University of Applied Sciences
+  - family-names: Van Goey
+    given-names: Jeroen
+    orcid: 'https://orcid.org/0000-0003-4480-5567'
+    affiliation: InstaDeep
+repository-code: 'https://github.com/matchms/chemap'
+abstract: >-
+  chemap is an open-source Python library for molecular fingerprint
+  computation, molecular similarity analysis, fingerprint benchmarking,
+  and chemical space visualization. It provides unified interfaces for
+  binary and count fingerprints in folded and unfolded representations,
+  optimized similarity calculations, and CPU- and GPU-based dimensionality
+  reduction using UMAP.
+keywords:
+  - Python
+  - cheminformatics
+  - molecular fingerprints
+  - molecular similarity
+  - Tanimoto similarity
+  - chemical space
+  - dimensionality reduction
+  - UMAP
+  - benchmarking
+license: MIT
+preferred-citation:
+  type: article
+  title: 'Count your bits: fingerprint benchmarking to assess broad chemical space representation'
+  authors:
+    - family-names: Huber
+      given-names: Florian
+      orcid: 'https://orcid.org/0000-0002-3535-9406'
+      affiliation: Centre for Digitalisation and Digitality, Düsseldorf University of Applied Sciences
+    - family-names: Pollmann
+      given-names: Julian
+      orcid: 'https://orcid.org/0009-0004-3784-0019'
+      affiliation: Centre for Digitalisation and Digitality, Düsseldorf University of Applied Sciences
+  journal: Journal of Cheminformatics
+  volume: 18
+  notes: Article number 83
+  year: 2026
+  month: 6
+  date-published: '2026-06-30'
+  doi: '10.1186/s13321-026-01245-y'
+  url: 'https://doi.org/10.1186/s13321-026-01245-y'
