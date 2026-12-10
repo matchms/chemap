@@ -9,6 +9,11 @@
 
 Library for computing molecular fingerprint-based similarities and dimensionality-reduction-based chemical-space visualizations.
 
+## Citation
+
+If you use `chemap` for your research project, please cite the following article:
+F. Huber & J. Pollmann, "Count your bits: fingerprint benchmarking to assess broad chemical space representation", Journal of Cheminformatics, 2026, 18, 83, https://link.springer.com/article/10.1186/s13321-026-01245-y
+
 ## Installation
 
 `chemap` can be installed using pip:
